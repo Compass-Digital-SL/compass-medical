@@ -313,8 +313,10 @@ html.gl .ch-card { padding: 22px 24px 24px; border-radius: 14px; background: rgb
   html.gl .sample-note { left: 20px; right: 20px; top: 88px; }
   html:not(.gl) .ch { grid-template-columns: 1fr; gap: 20px; }
   html:not(.gl) .ch:nth-of-type(even) .ch-photo { order: 0; }
-  html:not(.gl) .stage { padding-left: 32px; }
-  html:not(.gl) .trace-svg { left: 18px; width: 18px; }
+  html:not(.gl) .stage { padding-left: 0; }
+  html:not(.gl) .trace-svg { display: none; }
+  .lb { padding-bottom: 42px; }
+  .lb figcaption { flex-direction: column; gap: 2px; font-size: 0.66rem; bottom: 6px; }
   .inside-head, .request-grid, .foot-grid { grid-template-columns: 1fr; }
   .inside h2 { grid-row: auto; }
   .lightbox { grid-template-columns: repeat(6, 1fr); grid-auto-rows: 64px; }
