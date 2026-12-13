@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Fernline Medical Centre, a Compass Digital concept</title>
+  <meta name="description" content="Follow one visit to a family medical centre in Colombo, told by the patient, from taking a number to going home. A fictional Compass Digital design concept.">
+  <link rel="canonical" href="https://compass-medical.vercel.app/">
+  <meta name="theme-color" content="#0E2A24">
+  <meta name="color-scheme" content="dark">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://compass-medical.vercel.app/">
+  <meta property="og:title" content="Fernline Medical Centre, a Compass Digital concept">
+  <meta property="og:description" content="One visit to a Colombo family doctor, counted down from number six to home. A fictional brand designed by Compass Digital.">
+  <meta property="og:image" content="https://compass-medical.vercel.app/assets/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/newsreader-latin-400-italic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preconnect" href="https://images.unsplash.com" crossorigin>
+  <link rel="stylesheet" href="style.css?v=1">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "name": "Fernline Medical Centre",
+        "url": "https://compass-medical.vercel.app/"
+      },
+      {
+        "@type": "Organization",
+        "name": "Fernline Medical Centre",
+        "url": "https://compass-medical.vercel.app/",
+        "description": "Fernline Medical Centre is a fictional Compass Digital portfolio concept, not a real medical centre."
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="mast">
+    <a class="brand" href="#top" translate="no" aria-label="Fernline Medical Centre, back to the top">
+      <svg class="brand-mark" viewBox="0 0 40 16" aria-hidden="true"><path d="M1 10h10l2-4 3 9 3-14 3 13 2-4h15"/></svg>
+      <span class="brand-name">Fernline</span>
+      <span class="brand-sub">Medical Centre</span>
+    </a>
+    <div class="queue" aria-live="polite">
+      <span class="queue-label">Stops to home</span>
+      <span class="queue-num" data-queue><span class="flap" data-flap>06</span></span>
+      <span class="queue-step" data-queue-step>Arrive</span>
+    </div>
+  </header>
+
+  <nav class="tabs" aria-label="Sections">
+    <ol>
+      <li><a href="#ch-6" data-tab="0"><span class="tab-n">06</span><span class="tab-l">Arrive</span></a></li>
+      <li><a href="#ch-5" data-tab="1"><span class="tab-n">05</span><span class="tab-l">Triage</span></a></li>
+      <li><a href="#ch-4" data-tab="2"><span class="tab-n">04</span><span class="tab-l">Doctor</span></a></li>
+      <li><a href="#ch-3" data-tab="3"><span class="tab-n">03</span><span class="tab-l">Tests</span></a></li>
+      <li><a href="#ch-2" data-tab="4"><span class="tab-n">02</span><span class="tab-l">Pharmacy</span></a></li>
+      <li><a href="#ch-1" data-tab="5"><span class="tab-n">01</span><span class="tab-l">Home</span></a></li>
+      <li><a href="#inside" data-tab="6"><span class="tab-n">In</span><span class="tab-l">Inside</span></a></li>
+      <li><a href="#request" data-tab="7" class="tab-req"><span class="tab-n">00</span><span class="tab-l">Request</span></a></li>
+    </ol>
+  </nav>
+
+  <canvas class="scene" aria-hidden="true"></canvas>
+
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="hero-note">A walk-in family medical centre, Colombo</p>
+        <h1 id="hero-title">Family doctors in Colombo, <em>one number at a time</em></h1>
+        <p class="lead">Six stops lie between the front door and home. Scroll to follow one visit, told by the patient: the ticket, the nurse, the doctor, the tests, the pharmacy and the ride back.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#request">Request a visit
+            <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+          <a class="btn btn-quiet" href="#visit">Follow the visit
+            <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg></a>
+        </div>
+        <p class="concept">Fernline is a fictional brand, designed by Compass Digital as a portfolio concept. Not a real medical centre.</p>
+      </div>
+      <p class="drag-hint" aria-hidden="true">
+        <svg class="i" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg>
+        Drag to turn the stethoscope
+      </p>
+    </section>
+
+    <section class="visit" id="visit" aria-labelledby="visit-title">
+      <h2 class="visually-hidden" id="visit-title">One visit, counted down from six to home</h2>
+      <svg class="trace-svg" viewBox="0 0 40 1200" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M20 0V120l-6 10 8 22 10-70 4 66 4-12V320l-5 8 7 20 9-64 4 62 3-10V520l-6 9 8 22 10-70 4 66 4-12V720l-5 8 7 20 9-64 4 62 3-10V920l-6 9 8 22 10-70 4 66 4-12V1200"/></svg>
+      <div class="stage">
+        <p class="sample-note">A sample visit, told by a fictional patient. Photographs are Unsplash stock, not Fernline's rooms or staff.</p>
+
+        <article class="ch" id="ch-6" data-ch="0" aria-labelledby="ch6-t">
+          <figure class="ch-photo"><img src="https://images.unsplash.com/photo-1777269749032-d8d458ae594d?auto=format&amp;fit=crop&amp;w=1200&amp;h=800&amp;q=70" width="1200" height="800" loading="lazy" alt="A bright clinic corridor with blue waiting benches and numbered doors"></figure>
+          <div class="ch-card">
+            <p class="ch-n"><span>06</span> Arrive</p>
+            <h3 id="ch6-t">I take a number at the door</h3>
+            <p>The desk asks my name and what brought me in, then hands me a paper ticket. Six stops between here and home, and the first one is a seat.</p>
+          </div>
+        </article>
+
+        <article class="ch" id="ch-5" data-ch="1" aria-labelledby="ch5-t">
+          <figure class="ch-photo"><img src="https://images.unsplash.com/photo-1758691462123-8a17ae95d203?auto=format&amp;fit=crop&amp;w=1200&amp;h=800&amp;q=70" width="1200" height="800" loading="lazy" alt="A clinician checks a patient's blood pressure with a cuff and stethoscope"></figure>
+          <div class="ch-card">
+            <p class="ch-n"><span>05</span> Triage</p>
+            <h3 id="ch5-t">A nurse checks the basics first</h3>
+            <p>Blood pressure, temperature, weight. They go on my card, so the doctor starts with numbers, not guesses.</p>
+          </div>
+        </article>
+
+        <article class="ch" id="ch-4" data-ch="2" aria-labelledby="ch4-t">
+          <figure class="ch-photo"><img src="https://images.unsplash.com/photo-1758691461935-202e2ef6b69f?auto=format&amp;fit=crop&amp;w=1200&amp;h=800&amp;q=70" width="1200" height="800" loading="lazy" alt="A doctor talks with a patient across a desk in a consulting room"></figure>
+          <div class="ch-card">
+            <p class="ch-n"><span>04</span> Doctor</p>
+            <h3 id="ch4-t">I tell the doctor the whole story</h3>
+            <p>The doctor asks when it started and what makes it worse, listens to my chest, then explains what's likely going on in plain words.</p>
+          </div>
+        </article>
+
+        <article class="ch" id="ch-3" data-ch="3" aria-labelledby="ch3-t">
+          <figure class="ch-photo"><img src="https://images.unsplash.com/photo-1615461066159-fea0960485d5?auto=format&amp;fit=crop&amp;w=1200&amp;h=800&amp;q=70" width="1200" height="800" loading="lazy" alt="A healthcare worker in white gloves draws blood from a patient's arm"></figure>
+          <div class="ch-card">
+            <p class="ch-n"><span>03</span> Tests</p>
+            <h3 id="ch3-t">The blood test is down the corridor</h3>
+            <p>One small tube, taken in the next room. Before I go, I'm told when the result should be ready and how I'll hear about it.</p>
+          </div>
+        </article>
+
+        <article class="ch" id="ch-2" data-ch="4" aria-labelledby="ch2-t">
+          <figure class="ch-photo"><img src="https://images.unsplash.com/photo-1580281657527-47f249e8f4df?auto=format&amp;fit=crop&amp;w=1200&amp;h=800&amp;q=70" width="1200" height="800" loading="lazy" alt="A pharmacist in a white coat reaches for a box of medicine on a shelf"></figure>
+          <div class="ch-card">
+            <p class="ch-n"><span>02</span> Pharmacy</p>
+            <h3 id="ch2-t">The pharmacist reads the label back to me</h3>
+            <p>How much, how often, with food or without. I repeat it once, and the times go on the packet in pen.</p>
+          </div>
+        </article>
+
+        <article class="ch" id="ch-1" data-ch="5" aria-labelledby="ch1-t">
+          <figure class="ch-photo"><img src="https://images.unsplash.com/photo-1790316797786-0b0ac9c5d3ac?auto=format&amp;fit=crop&amp;w=1200&amp;h=800&amp;q=70" width="1200" height="800" loading="lazy" alt="A red tuk-tuk crosses a street in front of a red-brick building in Pettah, Colombo"></figure>
+          <div class="ch-card">
+            <p class="ch-n"><span>01</span> Home</p>
+            <h3 id="ch1-t">A tuk-tuk home, with a plan</h3>
+            <p>I know what to take, what to watch for and when to come back. My ticket goes in the box by the door. Next number, please.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="inside" id="inside" aria-labelledby="inside-title">
+      <div class="wrap inside-head">
+        <h2 id="inside-title">Inside a visit</h2>
+        <p>What a day at a family medical centre can hold. The list is sample content for this concept, and the photographs are stock from Unsplash standing in for a real centre's own.</p>
+        <ul class="services" data-sample aria-label="Sample services">
+          <li>General consultations</li>
+          <li>Child health check-ups</li>
+          <li>Vaccinations</li>
+          <li>Blood tests on site</li>
+          <li>Prescriptions filled</li>
+          <li>Follow-up visits</li>
+        </ul>
+      </div>
+      <div class="lightbox" data-lightbox>
+        <figure class="lb lb-1"><img src="https://images.unsplash.com/photo-1787496994323-59ac5cff09f9?auto=format&amp;fit=crop&amp;w=900&amp;h=1100&amp;q=70" width="900" height="1100" loading="lazy" alt="Two cream armchairs and a potted plant against a wood-slatted wall in a waiting area"><figcaption>Waiting area <span>Enio Pereira da Silva</span></figcaption></figure>
+        <figure class="lb lb-2"><img src="https://images.unsplash.com/photo-1758691461990-03b49d969495?auto=format&amp;fit=crop&amp;w=1200&amp;h=800&amp;q=70" width="1200" height="800" loading="lazy" alt="A doctor writes on a patient's chart on a clipboard"><figcaption>Notes on the card <span>Vitaly Gariev</span></figcaption></figure>
+        <figure class="lb lb-3"><img src="https://images.unsplash.com/photo-1631217868264-e5b90bb7e133?auto=format&amp;fit=crop&amp;w=1200&amp;h=800&amp;q=70" width="1200" height="800" loading="lazy" alt="A smiling doctor in a white coat talks with a patient in a clinic room"><figcaption>Consulting room <span>National Cancer Institute</span></figcaption></figure>
+        <figure class="lb lb-4"><img src="https://images.unsplash.com/photo-1639772823849-6efbd173043c?auto=format&amp;fit=crop&amp;w=900&amp;h=1100&amp;q=70" width="900" height="1100" loading="lazy" alt="A gloved hand lifts a labelled blood sample tube from a rack"><figcaption>Sample tubes <span>Akram Huseyn</span></figcaption></figure>
+        <figure class="lb lb-5"><img src="https://images.unsplash.com/photo-1576091358783-a212ec293ff3?auto=format&amp;fit=crop&amp;w=1200&amp;h=800&amp;q=70" width="1200" height="800" loading="lazy" alt="A pharmacist shows a pill bottle to a woman at the counter"><figcaption>At the counter <span>Rhoda Baer, National Cancer Institute</span></figcaption></figure>
+        <figure class="lb lb-6"><img src="https://images.unsplash.com/photo-1758654860024-9e352f70d1f9?auto=format&amp;fit=crop&amp;w=1200&amp;h=800&amp;q=70" width="1200" height="800" loading="lazy" alt="A black and white photo of patients waiting on chairs along a long hospital hallway"><figcaption>The queue, 1970s <span>Navy Medicine</span></figcaption></figure>
+      </div>
+    </section>
+
+    <section class="request" id="request" aria-labelledby="request-title">
+      <div class="wrap request-grid">
+        <div class="request-copy">
+          <p class="ch-n"><span>00</span> Your turn</p>
+          <h2 id="request-title">Request a visit</h2>
+          <p>Fill in the card, turn it over, then send it to the centre on WhatsApp or by email. It's a request, not a booking: the desk replies to confirm a time.</p>
+          <p class="warn"><strong>In an emergency, don't use this card.</strong> Call 1990 for the Suwa Seriya ambulance or go to the nearest emergency unit.</p>
+        </div>
+
+        <div class="card-wrap">
+          <form class="vcard" novalidate data-vcard>
+            <div class="vcard-inner">
+              <fieldset class="face face-front" data-face="front">
+                <legend class="face-title"><span>Visit request card</span><span class="face-side">Side 1 of 2</span></legend>
+
+                <div class="field" data-field="reason">
+                  <p class="q" id="q-reason">What's it about?</p>
+                  <div class="chips" role="radiogroup" aria-labelledby="q-reason" data-sample>
+                    <label class="chip"><input type="radio" name="reason" value="General consultation"><span>General consultation</span></label>
+                    <label class="chip"><input type="radio" name="reason" value="Fever or cold"><span>Fever or cold</span></label>
+                    <label class="chip"><input type="radio" name="reason" value="Child health check-up"><span>Child check-up</span></label>
+                    <label class="chip"><input type="radio" name="reason" value="Blood test"><span>Blood test</span></label>
+                    <label class="chip"><input type="radio" name="reason" value="Vaccination"><span>Vaccination</span></label>
+                    <label class="chip"><input type="radio" name="reason" value="Follow-up visit"><span>Follow-up</span></label>
+                    <label class="chip"><input type="radio" name="reason" value="Something else"><span>Something else</span></label>
+                  </div>
+                  <p class="err" id="e-reason" hidden>Pick what the visit is about</p>
+                </div>
+
+                <div class="field" data-field="day">
+                  <p class="q" id="q-day">Which day suits you?</p>
+                  <div class="chips chips-days" role="radiogroup" aria-labelledby="q-day" data-days></div>
+                  <p class="err" id="e-day" hidden>Pick a day</p>
+                </div>
+
+                <div class="field" data-field="time">
+                  <p class="q" id="q-time">Time of day</p>
+                  <div class="chips" role="radiogroup" aria-labelledby="q-time">
+                    <label class="chip"><input type="radio" name="time" value="Morning" checked><span>Morning</span></label>
+                    <label class="chip"><input type="radio" name="time" value="Afternoon"><span>Afternoon</span></label>
+                    <label class="chip"><input type="radio" name="time" value="Evening"><span>Evening</span></label>
+                  </div>
+                </div>
+
+                <div class="face-foot">
+                  <span class="ticket-no" aria-hidden="true">No. <b data-ticket>06</b></span>
+                  <button type="button" class="btn btn-primary" data-turn="back">Turn the card over
+                    <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg></button>
+                </div>
+              </fieldset>
+
+              <fieldset class="face face-back" data-face="back">
+                <legend class="face-title"><span>Who's coming in</span><span class="face-side">Side 2 of 2</span></legend>
+
+                <div class="field" data-field="for">
+                  <p class="q" id="q-for">The visit is for</p>
+                  <div class="chips" role="radiogroup" aria-labelledby="q-for">
+                    <label class="chip"><input type="radio" name="for" value="Me" checked><span>Me</span></label>
+                    <label class="chip"><input type="radio" name="for" value="My child"><span>My child</span></label>
+                    <label class="chip"><input type="radio" name="for" value="Someone else"><span>Someone else</span></label>
+                  </div>
+                </div>
+
+                <div class="field">
+                  <label class="q" for="f-name">Your name</label>
+                  <input class="line" id="f-name" name="name" type="text" autocomplete="name" placeholder="Name…" aria-describedby="e-name">
+                  <p class="err" id="e-name" hidden>Add your name so the desk knows who to reply to</p>
+                </div>
+
+                <div class="field">
+                  <label class="q" for="f-phone">Phone or WhatsApp number</label>
+                  <input class="line" id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="07X XXX XXXX…" aria-describedby="e-phone">
+                  <p class="err" id="e-phone" hidden>Add a number with at least 9 digits</p>
+                </div>
+
+                <div class="field">
+                  <label class="q" for="f-note">Anything the desk should know first <span class="opt">(optional)</span></label>
+                  <textarea class="line" id="f-note" name="note" rows="2" placeholder="For example, a wheelchair is needed…"></textarea>
+                </div>
+
+                <div class="face-foot">
+                  <button type="button" class="btn btn-quiet" data-turn="front">
+                    <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg>Side 1</button>
+                  <button type="submit" class="btn btn-primary">Make my request</button>
+                </div>
+              </fieldset>
+            </div>
+          </form>
+
+          <div class="summary" data-summary hidden tabindex="-1" aria-labelledby="sum-title">
+            <p class="stamp" aria-hidden="true">Request, not confirmed</p>
+            <h3 id="sum-title">Your request card is ready</h3>
+            <dl data-summary-list></dl>
+            <p class="sum-note">Send it, and the Fernline desk replies to offer a time. Nothing is booked until they do.</p>
+            <div class="sum-actions">
+              <a class="btn btn-primary" data-send="wa" href="#" target="_blank" rel="noopener">
+                <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719"/></svg>Send on WhatsApp</a>
+              <a class="btn btn-quiet" data-send="mail" href="#">
+                <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"/><rect x="2" y="4" width="20" height="16" rx="2"/></svg>Send by email</a>
+              <button type="button" class="linkish" data-edit>Change the card</button>
+            </div>
+          </div>
+          <p class="status" aria-live="polite" data-status></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot" aria-labelledby="foot-title">
+    <div class="wrap foot-grid">
+      <div>
+        <h2 id="foot-title" class="foot-brand" translate="no">Fernline <em>Medical Centre</em></h2>
+        <p>A fictional family medical centre, designed by <a href="https://compassdigital.space/">Compass Digital</a> as a portfolio concept. Nothing on this page is medical advice, and no visit is booked through it.</p>
+      </div>
+      <ul class="contact" aria-label="Contact">
+        <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719"/></svg><a data-contact="wa" href="#">WhatsApp</a></li>
+        <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"/></svg><a data-contact="phone" href="#">Phone</a></li>
+        <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"/><rect x="2" y="4" width="20" height="16" rx="2"/></svg><a data-contact="email" href="#">Email</a></li>
+        <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg><span data-contact="address">Address</span></li>
+        <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg><span data-contact="hours">Opening hours</span></li>
+      </ul>
+      <p class="credits">Photographs from Unsplash (Unsplash License): Tasha Kostyuk, Vitaly Gariev, Nguyễn Hiệp, National Cancer Institute, Jeremiah Roshanth, Enio Pereira da Silva, Akram Huseyn, Navy Medicine. They are stock images, not Fernline's rooms, staff or patients. Stethoscope and trace are drawn in code with three.js.</p>
+    </div>
+  </footer>
+
+  <script type="module" src="script.js?v=1"></script>
+</body>
+</html>

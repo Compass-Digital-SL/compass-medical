@@ -1,0 +1,11 @@
+{
+  "name": "compass-medical",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Fernline Medical Centre, a fictional Compass Digital showcase landing page.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "UNLICENSED"
+}
