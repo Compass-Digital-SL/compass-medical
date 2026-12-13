@@ -106,8 +106,8 @@ p { margin: 0; text-wrap: pretty; }
 .tabs ol { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 4px; align-items: flex-end; }
 .tabs a {
   display: flex; flex-direction: column; align-items: center; gap: 6px;
-  width: var(--tab-w); padding: 12px 0 14px;
-  writing-mode: vertical-rl; text-decoration: none;
+  width: var(--tab-w); padding: 10px 0 14px;
+  text-decoration: none;
   background: var(--ground-lift); color: var(--paper-dim);
   border: 1px solid var(--line); border-right: 0;
   border-radius: 10px 0 0 10px;
@@ -116,8 +116,8 @@ p { margin: 0; text-wrap: pretty; }
   position: relative;
 }
 .tabs a::before { content: ""; position: absolute; left: -1px; top: 10px; bottom: 10px; width: 3px; border-radius: 2px; background: transparent; transition: background-color .25s; }
-.tab-n { writing-mode: horizontal-tb; font: 500 0.7rem/1 var(--mono); letter-spacing: 0.04em; color: var(--paper-mute); }
-.tab-l { font: 400 0.82rem/1 var(--body); letter-spacing: 0.02em; }
+.tab-n { font: 500 0.7rem/1 var(--mono); letter-spacing: 0.04em; color: var(--paper-mute); }
+.tab-l { writing-mode: vertical-rl; font: 400 0.82rem/1 var(--body); letter-spacing: 0.02em; }
 .tabs a:hover { transform: translateX(0); color: var(--paper); }
 .tabs a.is-done { color: var(--paper-mute); }
 .tabs a.is-done::before { background: var(--line-strong); }
@@ -298,11 +298,11 @@ html.gl .ch-card { padding: 22px 24px 24px; border-radius: 14px; background: rgb
   .tabs ol { flex-direction: row; gap: 0; overflow-x: auto; scrollbar-width: none; align-items: stretch; }
   .tabs ol::-webkit-scrollbar { display: none; }
   .tabs li { flex: 1 0 auto; }
-  .tabs a { writing-mode: horizontal-tb; width: auto; min-width: 64px; min-height: 52px; padding: 8px 10px 10px; gap: 4px; border: 0; border-radius: 10px 10px 0 0; transform: translateY(4px); background: transparent; }
+  .tabs a { width: auto; min-width: 64px; min-height: 52px; padding: 8px 10px 10px; gap: 4px; border: 0; border-radius: 10px 10px 0 0; transform: translateY(4px); background: transparent; }
   .tabs a[aria-current="true"] { transform: translateY(0); width: auto; }
   .tabs a::before { left: 10px; right: 10px; top: auto; bottom: 0; width: auto; height: 3px; }
   .tabs .tab-req { background: transparent; color: var(--paper); }
-  .tab-l { font-size: 0.75rem; }
+  .tab-l { writing-mode: horizontal-tb; font-size: 0.75rem; }
   body { padding-bottom: 56px; }
   .wrap, html:not(.gl) .stage, .lightbox { width: calc(100% - 40px); margin-inline: 20px; }
   .hero { padding-right: 20px; align-content: end; padding-bottom: 96px; }
