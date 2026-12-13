@@ -71,7 +71,8 @@ p { margin: 0; text-wrap: pretty; }
 
 /* Masthead and queue display */
 .mast {
-  position: fixed; inset: 0 auto auto 0; z-index: 20;
+  position: fixed; inset: 0 0 auto 0; z-index: 20;
+  background: linear-gradient(180deg, rgba(8, 32, 27, 0.92) 0%, rgba(8, 32, 27, 0.6) 60%, rgba(8, 32, 27, 0) 100%);
   display: flex; align-items: center; gap: clamp(16px, 3vw, 40px);
   padding: max(14px, env(safe-area-inset-top)) clamp(20px, 5vw, 64px) 14px;
   pointer-events: none;
