@@ -2,7 +2,7 @@
 
 A Compass Digital showcase landing page for a fictional walk-in family medical centre in Colombo. It follows one patient's visit, told in the first person, through a 3D scroll story: a stethoscope whose tubing becomes an ECG trace, with one heartbeat per stop.
 
-Live: https://compass-medical.vercel.app/
+Live: https://compass-medical-wine.vercel.app/
 
 Fernline is not a real medical centre. Nothing on the page is medical advice, and the request card only prepares a WhatsApp or email message; it books nothing.
 

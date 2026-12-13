@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://compass-medical.vercel.app/sitemap.xml
+Sitemap: https://compass-medical-wine.vercel.app/sitemap.xml
